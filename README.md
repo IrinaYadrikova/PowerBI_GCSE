@@ -14,8 +14,8 @@ This Power BI report provides an insightful and interactive analysis of GCSE out
 ### Pages Included
 
 1. **London Borough Summary**  
-   - Lists all London boroughs and key overall GCSE metrics (e.g. average Attainment 8 score overall and spesified for those who speaks English as a first language and to who English ia a second language ).
-   - Users can **filter by years period** and **drill through** for more detail information to a chosen Borough.
+   - Lists all London boroughs and key overall GCSE metrics (e.g. average Attainment 8 score overall and specified for those who speak English as a first language and to those for whom English is a second language ).
+   - Users can **filter by year period** and **drill through** for more detailed information to a chosen borough.
 
 ![Dashboard Page 1](Images/Page1.png)
 2. **Borough Drill Through View**  
